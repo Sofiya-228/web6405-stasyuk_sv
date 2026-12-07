@@ -15,7 +15,7 @@
         >
         <h2>Обратная связь</h2>
 
-<form id="feedback-form" class="feedback" method="post">
+<form id="feedback-form" class="feedback" method="post" novalidate>
     <p class="feedback__field">
                 <label class="feedback__label" for="reader-name">
                     Ваше имя:
@@ -27,12 +27,12 @@
                     name="readerName"
                     required
                 >
+                <span id="reader-name-hint" class="feedback__hint"></span>
             </p>
             <p class="feedback__field">
                 <label class="feedback__label" for="reader-email">
                     Электронная почта:
                 </label>
-
                 <input
                     class="feedback__input"
                     type="email"
@@ -40,6 +40,7 @@
                     name="readerEmail"
                     required
                 >
+                <span id="reader-email-hint" class="feedback__hint"></span>
             </p>
             <p class="feedback__field">
                 <label class="feedback__label">
@@ -57,6 +58,7 @@
                 Отправить
             </button>
         </form>
+        <p id="feedback-status"></p>
         <script src="feedback.js"></script>
     </body>
 </html>

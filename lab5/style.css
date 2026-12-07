@@ -7,6 +7,7 @@
     --link-color: #1f0568;
     --link-hover-color: rgb(170, 93, 21);
     --card-background: #ffffff;
+    --error-color: #9c1825;
 }
 
 * {
@@ -183,4 +184,25 @@ main {
         transform: translateX(100vw);
         opacity: 0;
     }
+}
+
+.feedback__hint {
+    display: block;
+    color: var(--error-color);
+}
+
+.server-facts {
+    margin-top: 32px;
+}
+
+.server-facts__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.server-facts__table th,
+.server-facts__table td {
+    border: 1px solid var(--border-color);
+    padding: 8px;
+    text-align: left;
 }
